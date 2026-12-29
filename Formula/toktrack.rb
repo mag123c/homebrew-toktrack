@@ -1,28 +1,28 @@
 class Toktrack < Formula
   desc "Ultra-fast token & cost tracker for AI CLIs (Claude, Codex, Gemini, Qwen, OpenCode, PI Agent)"
   homepage "https://github.com/mag123c/toktrack"
-  version "2.23.1"
+  version "2.24.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mag123c/toktrack/releases/download/v2.23.1/toktrack-darwin-arm64.tar.gz"
-      sha256 "dbc97a5d434b141eff4c870000b23f0123b9a9e4e62134c7c6f0937fb7713af3"
+      url "https://github.com/mag123c/toktrack/releases/download/v2.24.0/toktrack-darwin-arm64.tar.gz"
+      sha256 "4331e19561fe33a27ff46e340b72a25f45c4ba4b469c27bc6614031dec7d0044"
     end
     on_intel do
-      url "https://github.com/mag123c/toktrack/releases/download/v2.23.1/toktrack-darwin-x64.tar.gz"
-      sha256 "a05d45966144f51900028616dda66ec4dff8c85617f8fa351ff3602b758604eb"
+      url "https://github.com/mag123c/toktrack/releases/download/v2.24.0/toktrack-darwin-x64.tar.gz"
+      sha256 "f0b5f7f757ebb115d956f8e1d9c70c957b0ffa5c98d8c5ea613ec6b301dd2593"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mag123c/toktrack/releases/download/v2.23.1/toktrack-linux-arm64.tar.gz"
-      sha256 "a96de201d25edcdbc266c6178d4de9d17ffaf8cf1c66005074c9bcf6005f6c01"
+      url "https://github.com/mag123c/toktrack/releases/download/v2.24.0/toktrack-linux-arm64.tar.gz"
+      sha256 "c7654a23ecd7bbb1be405a69306e9c6280c100a5dbc4f975c3019bc1dff74f40"
     end
     on_intel do
-      url "https://github.com/mag123c/toktrack/releases/download/v2.23.1/toktrack-linux-x64.tar.gz"
-      sha256 "900ff95e86f31baef0a4cba381737b01b23766e6c99e4f29282badeb5e348e11"
+      url "https://github.com/mag123c/toktrack/releases/download/v2.24.0/toktrack-linux-x64.tar.gz"
+      sha256 "3540b77079848c127d0a411384189169f8aa1872637c9e3c7a00b47547ce305e"
     end
   end
 
